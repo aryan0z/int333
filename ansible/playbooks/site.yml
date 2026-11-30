@@ -1,0 +1,6 @@
+---
+- name: Configure baseline for DevOps lab hosts
+  hosts: devops_lab
+  become: true
+  roles:
+    - common

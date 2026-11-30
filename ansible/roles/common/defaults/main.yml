@@ -1,0 +1,8 @@
+---
+common_packages:
+  - curl
+  - vim
+  - git
+  - unattended-upgrades
+
+managed_marker_path: /etc/devops-config-managed

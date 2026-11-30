@@ -1,0 +1,31 @@
+# Secrets and local configuration
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+ansible/inventory/hosts.ini
+terraform/terraform.tfvars
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible
+*.retry
+.vault_password
+vault.yml
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
